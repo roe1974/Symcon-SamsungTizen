@@ -108,6 +108,9 @@ Das Modul schreibt nichts ins Meldungslog. Einzelheiten stehen im Debug-Fenster 
 
 ## Änderungen
 
+**2.2.2** (Januar 2027, roe1974)
+- Konfigurationsformular erscheint in der deutschen Konsole auf Deutsch
+
 **2.2.1** (Dezember 2026, roe1974)
 - Neue Adresse des Repositorys, sonst unverändert
 
